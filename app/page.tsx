@@ -230,6 +230,7 @@ export default function TeluguNightLanding() {
                       className="w-full h-full object-cover"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/30 pointer-events-none"></div>
+                  </div>
 
             {/* Scroll indicator */}
             {scrollY < 50 && (
