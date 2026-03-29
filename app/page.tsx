@@ -230,30 +230,6 @@ export default function TeluguNightLanding() {
                       className="w-full h-full object-cover"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/30 pointer-events-none"></div>
-                    
-                    {/* Book Now Widget - Centered */}
-                    <div className="absolute inset-0 flex items-center justify-center">
-                      <a
-                        href="https://telugunight.manipal.app/book"
-                        className="group relative px-8 sm:px-10 md:px-12 py-4 sm:py-5 md:py-6 bg-gradient-to-r from-orange-500 via-red-500 to-pink-500 hover:from-orange-600 hover:via-red-600 hover:to-pink-600 text-white font-bold text-base sm:text-lg md:text-xl rounded-xl transition-all duration-300 transform hover:scale-110 active:scale-95 shadow-2xl hover:shadow-orange-500/50 touch-manipulation font-[family-name:var(--font-poppins)] border-2 border-white/30"
-                        style={{
-                          backgroundSize: "200% 200%",
-                          animation: "gradient-shift 3s ease infinite",
-                        }}
-                      >
-                        <span className="relative z-10 flex items-center gap-2 sm:gap-3">
-                          <span>BOOK NOW</span>
-                          <svg className="w-5 h-5 sm:w-6 sm:h-6 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
-                          </svg>
-                        </span>
-                        <div className="absolute inset-0 rounded-xl bg-white/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
 
             {/* Scroll indicator */}
             {scrollY < 50 && (
